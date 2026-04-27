@@ -1,0 +1,1 @@
+This will insert #!/usr/bin/env INTERPRETER whenever you encounter a new file
